@@ -1,0 +1,1 @@
+# altitude-camera-privacy
